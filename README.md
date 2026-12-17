@@ -16,7 +16,7 @@ Código privado; este repositorio es un escaparate.
 
 ## Vídeo
 
-[▶ Ver la demostración completa (52 s, MP4)](docs/video/noobscribe-transcripcion.mp4)
+[▶ Ver la demostración completa (52 s)](https://ivanmm-profesional.github.io/noobscribe-transcripcion/docs/video/noobscribe-transcripcion.mp4) · [MP4 en el repositorio](docs/video/noobscribe-transcripcion.mp4)
 
 ## Capturas
 
