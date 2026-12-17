@@ -1,6 +1,6 @@
 # Noobscribe: transcripción de vídeo y audio a texto
 
-> *Desktop app that turns TikTok, Instagram and YouTube videos, or local audio and video files, into text with Whisper, entirely on your own PC.*
+> *Aplicación de escritorio que convierte en texto vídeos de TikTok, Instagram y YouTube, o archivos de audio y vídeo del equipo, con Whisper y sin salir de tu PC.*
 
 ![Demostración: de archivos a texto en cola](docs/demo.gif)
 
@@ -55,7 +55,7 @@ Demostración con audios de ejemplo generados con voz sintética y transcritos d
 - **Aplicación:** Python 3.12 con Flask como servidor local y pywebview sobre Microsoft WebView2 como ventana de escritorio.
 - **Voz a texto:** faster-whisper (CTranslate2), en GPU NVIDIA con CUDA o en CPU.
 - **Audio:** yt-dlp para descargarlo y ffmpeg para extraerlo de los archivos locales.
-- **Interfaz:** HTML, CSS y JavaScript sin frameworks.
+- **Interfaz:** HTML, CSS y JavaScript sin marcos de trabajo.
 - **Instalador y pruebas:** PyInstaller con un instalador propio para Windows, y pytest.
 
 ---
